@@ -5,19 +5,19 @@ class Saya < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/databook-studio/saya-cli/releases/download/v0.5.1/saya-0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "e34b8ebe21a5397c330a7fabf5122626fffedaf5fc5f286eb1699953fcc09581"
+      url "https://github.com/databook-studio/saya-cli/releases/download/v0.5.2/saya-0.5.2-aarch64-apple-darwin.tar.gz"
+      sha256 "5afc35ffeee9295e1a390a7d89c8c8295abac83c7857875dfc3bc2db55dd019e"
     end
     on_intel do
-      url "https://github.com/databook-studio/saya-cli/releases/download/v0.5.1/saya-0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "29cc262d43b75b20419a08a91d6fc45e94ca2a130564dfe7178acc09868e80c9"
+      url "https://github.com/databook-studio/saya-cli/releases/download/v0.5.2/saya-0.5.2-x86_64-apple-darwin.tar.gz"
+      sha256 "76f7b67c05a943399cfa0029474c56bf7c94046df30ef067c55b6a0626dd17f7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/databook-studio/saya-cli/releases/download/v0.5.1/saya-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "43df432c15cb52fd83493d84f0220b065a8e56afc202676fef6daccf631412fa"
+      url "https://github.com/databook-studio/saya-cli/releases/download/v0.5.2/saya-0.5.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2d97124ea264f4524cd713b7db914d6896d75049f86197495c9151cb8c46c0d5"
     end
   end
 
